@@ -1,0 +1,19 @@
+title: Crystal Stairs
+par: 20
+---
+...................X
+...................X
+.P........$...$....X
+XXXX###XXXXXXXXXXXXX
+...................X
+...................X
+..H........a.$..a$.X
+XXHXXX##XXXXXXXXXXXX
+..H................X
+..H................X
+..H...Q.....----.H.X
+XXXXXXXXX##X....XHXX
+.................H.X
+.................H.X
+....Q..E*........H.X
+XXXXXXXXXXXXXXXXXXXX

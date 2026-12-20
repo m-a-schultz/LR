@@ -1,0 +1,24 @@
+title: Bell Chain
+par: 24
+shrine_radius: 9
+---
+...................X
+...................X
+.P$...........$....X
+XXXXXXXX###XXXXXXXXX
+...................X
+...................X
+.....$.N..G........X
+XXXXXXXXXXXXX###XXXX
+...................X
+...................X
+........Q..*----.H.X
+XXXX##XXXXXX....XHXX
+.................H.X
+.................H.X
+..H.N$GT....----.H.X
+XXHXXXXXX##X....XXXX
+..H................X
+..H................X
+..H.$.Q..R$.....*E.X
+XXXXXXXXXXXXXXXXXXXX

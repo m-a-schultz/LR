@@ -1,0 +1,27 @@
+title: The Long Gallery
+par: 25
+---
+...................X
+...................X
+.P.$.....----..$$..X
+XXXXX###X....XXXXXXX
+...................X
+...................X
+....$.....G./XX\...X
+XXXXXX###XXXXXXXXXXX
+...................X
+...................X
+.............Q...H.X
+XXXXXXXX##XXXXXXXHXX
+.................H.X
+.................H.X
+..H.N.*GT........H.X
+XXHXXXXXXXX##XXXXXXX
+..H................X
+..H................X
+..H.$Q....$.----.H.X
+XXXXXXX##XXX....XHXX
+.................H.X
+.................H.X
+..a.ET.*.$./XX\..H.X
+XXXXXXXXXXXXXXXXXXXX

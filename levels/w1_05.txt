@@ -1,0 +1,15 @@
+title: Bellflower Slope
+par: 30
+---
+...................X
+...................X
+.P........$..$...H.X
+XXXXXXX##XXXXXXXXHXX
+.................H.X
+.................H.X
+..H........T.....H.X
+XXHXXXX##XXXXXXXXXXX
+..H................X
+..H................X
+..H.....*....$E....X
+XXXXXXXXXXXXXXXXXXXX

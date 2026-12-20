@@ -1,0 +1,23 @@
+title: Scalloped Arches
+par: 26
+---
+...................X
+...................X
+.P............$....X
+XXXXXXXX###XXXXXXXXX
+...................X
+...............$...X
+..H.N$G$....../XX\.X
+XXHXXXXXXX##XXXXXXXX
+..H................X
+..H................X
+..H.----....$*.T.H.X
+XXXX....X##XXXXXXHXX
+.................H.X
+......$..........H.X
+..H../XX\......Q.H.X
+XXHXXXXXXXXX##XXXXXX
+..H................X
+..H................X
+..H.N..G.....*...$EX
+XXXXXXXXXXXXXXXXXXXX

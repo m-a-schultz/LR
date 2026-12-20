@@ -1,0 +1,11 @@
+title: Warm Welcome
+par: 21
+---
+...................X
+...................X
+.P........$......H.X
+XXXXXX##XXXXXXXXXHXX
+.................H.X
+.................H.X
+..E$...T...*.....H.X
+XXXXXXXXXXXXXXXXXXXX

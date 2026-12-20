@@ -1,0 +1,15 @@
+title: Trapdoor Hill
+par: 24
+---
+...................X
+...................X
+.P............$....X
+XXXX###XXXXXXXXXXXXX
+...................X
+...................X
+..H.......$T.......X
+XXHXXXXXXXXXXXXXXXXX
+..H................X
+..H................X
+..H...........*E...X
+XXXXXXXXXXXXXXXXXXXX

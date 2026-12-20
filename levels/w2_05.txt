@@ -1,0 +1,19 @@
+title: Lantern Walk
+par: 22
+---
+...................X
+...................X
+.P.......$.......$.X
+XXXXX###XXXXXXXXXXXX
+...................X
+..............$....X
+..H.Q......../XX\..X
+XXHXXXX##XXXXXXXXXXX
+..H................X
+..H................X
+..H...T.a........H.X
+XXXXXXXXXXXXX##XXHXX
+.................H.X
+.................H.X
+......E...*...$..H.X
+XXXXXXXXXXXXXXXXXXXX

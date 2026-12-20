@@ -1,0 +1,16 @@
+title: Rising Water
+par: 33
+tide: 4 18 5
+---
+...................X
+...................X
+.P...............H.X
+XXXXXXX##XXXXXXXXHXX
+.................H.X
+.................H.X
+..H..$........T..H.X
+XXHXXXXXXX##XXXXXXXX
+..H................X
+..H................X
+..H...$......$.*E..X
+XXXXXXXXXXXXXXXXXXXX

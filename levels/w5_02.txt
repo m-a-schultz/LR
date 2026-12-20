@@ -1,0 +1,15 @@
+title: Garden Gate
+par: 31
+---
+...................X
+...................X
+.P..$...$$.......H.X
+XXXXXXXXXXXX##XXXHXX
+.................H.X
+.................H.X
+..H........N..G..H.X
+XXHXXX##XXXXXXXXXXXX
+..H................X
+..H................X
+..H....*./XX\.E....X
+XXXXXXXXXXXXXXXXXXXX

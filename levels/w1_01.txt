@@ -1,0 +1,10 @@
+title: Up, Down, Out
+par: 40
+---
+..............XXXXXX
+..............XXXXXX
+..*..H........XXXXXX
+XXXXXH........XXXXXX
+.P...H....$..E.XXXXX
+XXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXX

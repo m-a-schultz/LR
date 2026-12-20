@@ -1,0 +1,19 @@
+title: Canopy Walk
+par: 31
+---
+...................X
+...................X
+.P.......$....$..H.X
+XXXXXXXXXXX##XXXXHXX
+.................H.X
+.................H.X
+..H..----.....G$.H.X
+XXHXX....XX##XXXXXXX
+..H................X
+..H................X
+..H..........T...H.X
+XXXXXXXXX##XXXXXXHXX
+.................H.X
+.................H.X
+.......E.*.......H.X
+XXXXXXXXXXXXXXXXXXXX

@@ -1,0 +1,24 @@
+title: Ebb and Flow
+par: 27
+tide: 4 18 5
+---
+...................X
+...................X
+.P.......$.......$.X
+XXXXX###XXXXXXXXXXXX
+...................X
+...................X
+..H..G....$.----.$.X
+XXHXXXX##XXX....XXXX
+..H................X
+..H................X
+..H...........*..H.X
+XXXXXXXX##XXXXXXXHXX
+.................H.X
+.................H.X
+..H...a.T........H.X
+XXHXXXXXXXXX##XXXXXX
+..H................X
+..H................X
+..H.$....Q.....*E..X
+XXXXXXXXXXXXXXXXXXXX

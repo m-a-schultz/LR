@@ -1,0 +1,23 @@
+title: Under the Boughs
+par: 26
+---
+...................X
+...................X
+.P..............$$.X
+XXXX###XXXXXXXXXXXXX
+...................X
+...................X
+..H......../XX\.G..X
+XXHXXX##XXXXXXXXXXXX
+..H................X
+..H................X
+..H......Q...*...H.X
+XXXXX##XXXXXXXXXXHXX
+.................H.X
+.................H.X
+..H..............H.X
+XXHXXXXXXX##XXXXXXXX
+..H................X
+..H................X
+..H..$N$.G....*E$a.X
+XXXXXXXXXXXXXXXXXXXX

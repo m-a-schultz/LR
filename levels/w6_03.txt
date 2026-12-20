@@ -1,0 +1,16 @@
+title: Shrine Row
+par: 32
+shrine_radius: 9
+---
+...................X
+...................X
+.P.....$.........H.X
+XXXX##XXXXXXXXXXXHXX
+.................H.X
+.................H.X
+..H........N..G$.H.X
+XXHXXXX##XXXXXXXXXXX
+..H................X
+..H................X
+..H....R.$.....*E..X
+XXXXXXXXXXXXXXXXXXXX

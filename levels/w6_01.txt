@@ -1,0 +1,8 @@
+title: Bell Tower
+par: 40
+---
+...................X
+.P.a.$.$.R.A.*..K.EX
+##################XX
+##################XX
+XXXXXXXXXXXXXXXXXXXX

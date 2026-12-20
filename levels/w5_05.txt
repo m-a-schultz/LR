@@ -1,0 +1,23 @@
+title: Reflecting Pool
+par: 37
+---
+...................X
+...................X
+.P.$.$.....----....X
+XXXXXXX###X....XXXXX
+...................X
+...................X
+..H...G..N.........X
+XXHXXXXXXXX##XXXXXXX
+..H................X
+..H................X
+..H.$Q.*...$.....H.X
+XXXXXXXXXXXXX##XXHXX
+.................H.X
+.................H.X
+..H...........a..H.X
+XXHXXXXX##XXXXXXXXXX
+..H................X
+..H................X
+..H...*.T..$E/XX\..X
+XXXXXXXXXXXXXXXXXXXX

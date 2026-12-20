@@ -1,0 +1,15 @@
+title: Nursery Rounds
+par: 29
+---
+...................X
+...................X
+.P...............H.X
+XXXXXXXXXX##XXXXXHXX
+.................H.X
+.................H.X
+..H.......$N..G..H.X
+XXHXXX##XXXXXXXXXXXX
+..H................X
+..H................X
+..H..*....$...$E...X
+XXXXXXXXXXXXXXXXXXXX

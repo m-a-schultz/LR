@@ -1,0 +1,9 @@
+title: First Guard
+par: 35
+---
+................XXXX
+................XXXX
+................XXXX
+.P.$.....*..T.E.XXXX
+XXXXX#XXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXX

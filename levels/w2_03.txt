@@ -1,0 +1,9 @@
+title: Steep Steps
+par: 30
+---
+...................X
+...................X
+................$E.X
+........*...../XXXXX
+.P.$../XXX\.$/XXXXXX
+XXXXXXXXXXXXXXXXXXXX

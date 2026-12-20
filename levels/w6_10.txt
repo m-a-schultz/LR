@@ -1,0 +1,28 @@
+title: The Great Altar
+par: 28
+shrine_radius: 9
+---
+...................X
+...................X
+.P.........----....X
+XXXXX###XXX....XXXXX
+...................X
+....$..............X
+.../XX\.......N$G$.X
+XXXXXXXXXX###XXXXXXX
+...................X
+...........$.......X
+.......$$./XX\.Q.H.X
+XXXX##XXXXXXXXXXXHXX
+.................H.X
+.................H.X
+..H.......TN*$G..H.X
+XXHXXX##XXXXXXXXXXXX
+..H................X
+..H................X
+..H.----.....$Q..H.X
+XXXX....XX##XXXXXHXX
+.................H.X
+.................H.X
+..a.T.E*$R..N.G..H.X
+XXXXXXXXXXXXXXXXXXXX

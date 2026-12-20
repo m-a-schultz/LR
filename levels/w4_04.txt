@@ -1,0 +1,20 @@
+title: Terrace Run
+par: 31
+tide: 4 18 5
+---
+...................X
+...................X
+.P...............H.X
+XXXXXXXXX##XXXXXXHXX
+.................H.X
+.................H.X
+..H......$N..G...H.X
+XXHXX##XXXXXXXXXXXXX
+..H................X
+..H................X
+..H.T.----....$$.H.X
+XXXXXX....X##XXXXHXX
+.................H.X
+.................H.X
+...E*....$.......H.X
+XXXXXXXXXXXXXXXXXXXX

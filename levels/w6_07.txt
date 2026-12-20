@@ -1,0 +1,24 @@
+title: Inner Court
+par: 26
+shrine_radius: 9
+---
+...................X
+...................X
+.P$........$.......X
+XXXXXXX###XXXXXXXXXX
+...................X
+...............$...X
+..H.N$G......./XX\.X
+XXHXXXXXX##XXXXXXXXX
+..H................X
+..H................X
+..H........*.Q.$.H.X
+XXXXXXX##XXXXXXXXHXX
+.................H.X
+.................H.X
+..H........a..T$.H.X
+XXHXXXX##XXXXXXXXXXX
+..H................X
+..H................X
+..H..a.....G..N*E..X
+XXXXXXXXXXXXXXXXXXXX

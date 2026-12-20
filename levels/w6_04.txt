@@ -1,0 +1,20 @@
+title: Temple Stairs
+par: 39
+shrine_radius: 9
+---
+...................X
+...................X
+.P.....$.........H.X
+XXXXXXXXX##XXXXXXHXX
+.................H.X
+.................H.X
+..H..G.......a$..H.X
+XXHXXXXX##XXXXXXXXXX
+..H................X
+..H................X
+..H..........Q...H.X
+XXXXXXX##XXXXXXXXHXX
+.................H.X
+.................H.X
+....E$.*.$.......H.X
+XXXXXXXXXXXXXXXXXXXX

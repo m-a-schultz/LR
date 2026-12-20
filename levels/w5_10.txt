@@ -1,0 +1,27 @@
+title: The Palace Treasury
+par: 38
+---
+...................X
+...................X
+.P..............$..X
+XXXXXX###XXXXXXXXXXX
+...................X
+...................X
+...----..G.N.....$.X
+XXX....XXXXXX###XXXX
+...................X
+......$............X
+..$.12XX34.Q.....H.X
+XXXXXXXXXXXXX##XXHXX
+.................H.X
+.................H.X
+..H......G.*N..$.H.X
+XXHXX##XXXXXXXXXXXXX
+..H................X
+..H................X
+..H...----....Q..H.X
+XXXXXX....X##XXXXHXX
+.................H.X
+......$..........H.X
+.E$../XX\.$*$.T..H.X
+XXXXXXXXXXXXXXXXXXXX

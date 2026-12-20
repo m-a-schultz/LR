@@ -1,0 +1,19 @@
+title: Chime Terraces
+par: 24
+---
+...................X
+...................X
+.P$...........$....X
+XXXXXXXXXX###XXXXXXX
+...................X
+.......$...........X
+..H..12XX34......$.X
+XXHXXXXXXXXXXX##XXXX
+..H................X
+..H................X
+..H......T..----.H.X
+XXXXXX##XXXX....XHXX
+.................H.X
+.................H.X
+...E*......$.....H.X
+XXXXXXXXXXXXXXXXXXXX

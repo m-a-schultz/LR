@@ -1,0 +1,19 @@
+title: Painted Screens
+par: 34
+---
+...................X
+...................X
+.P$.....----.....H.X
+XXXXXXXX....X##XXHXX
+.................H.X
+.................H.X
+..H.$G..N........H.X
+XXHXXXXXXX##XXXXXXXX
+..H................X
+..H................X
+..H.......$Q.$...H.X
+XXXXXXX##XXXXXXXXHXX
+.................H.X
+.................H.X
+...E*.a..........H.X
+XXXXXXXXXXXXXXXXXXXX

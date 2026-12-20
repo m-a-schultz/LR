@@ -1,0 +1,28 @@
+title: The Great Stair
+par: 25
+shrine_radius: 9
+---
+...................X
+...................X
+.P.................X
+XXXXX###XXXXXXXXXXXX
+...................X
+...................X
+..a...----.....$G$.X
+XXXXXX....X###XXXXXX
+...................X
+...................X
+.../XX\.$....$Q$.H.X
+XXXXXXXXXX##XXXXXHXX
+.................H.X
+.................H.X
+..H..T.*----.....H.X
+XXHXXXXX....X##XXXXX
+..H................X
+..H........$.......X
+..H.G...../XX\.$.H.X
+XXXXXX##XXXXXXXXXHXX
+.................H.X
+.................H.X
+.....Q.T.E.*.....H.X
+XXXXXXXXXXXXXXXXXXXX

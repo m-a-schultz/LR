@@ -1,0 +1,16 @@
+title: Sea Steps
+par: 30
+tide: 4 18 5
+---
+...................X
+...................X
+.P.....$......$..H.X
+XXXXXXXXXX##XXXXXHXX
+.................H.X
+.................H.X
+..H........N..G..H.X
+XXHXXXX##XXXXXXXXXXX
+..H................X
+..H................X
+..H......$..*.E....X
+XXXXXXXXXXXXXXXXXXXX

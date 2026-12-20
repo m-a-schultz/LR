@@ -1,0 +1,24 @@
+title: Wet Floors
+par: 25
+tide: 4 18 5
+---
+...................X
+...................X
+.P.............$...X
+XXXXX###XXXXXXXXXXXX
+...................X
+...................X
+..H...Q$....$./XX\.X
+XXHXXXXXX##XXXXXXXXX
+..H................X
+..H................X
+..H..N*.G........H.X
+XXXXXXXXXXX##XXXXHXX
+.................H.X
+.................H.X
+..H..$.......$...H.X
+XXHXXXXXX##XXXXXXXXX
+..H................X
+..H................X
+..H....T.*.a...E...X
+XXXXXXXXXXXXXXXXXXXX

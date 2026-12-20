@@ -1,0 +1,19 @@
+title: Rope Bridge
+par: 28
+---
+...................X
+...................X
+.P.............$...X
+XXXXXXX###XXXXXXXXXX
+...................X
+.........$.........X
+..H...../XX\.......X
+XXHXXXXXXXXXXX##XXXX
+..H................X
+..H................X
+..H.N..G.........H.X
+XXXXXXXXXXX##XXXXHXX
+.................H.X
+.................H.X
+...E*.$Q.a.$.$...H.X
+XXXXXXXXXXXXXXXXXXXX

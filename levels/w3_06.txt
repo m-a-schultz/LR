@@ -1,0 +1,23 @@
+title: Hanging Gardens
+par: 25
+---
+...................X
+...................X
+.P...........$.....X
+XXXXXX###XXXXXXXXXXX
+...................X
+...................X
+..H...G..N.........X
+XXHXXXXXXXX##XXXXXXX
+..H................X
+..H................X
+..H..$*..........H.X
+XXXXXXXXXX##XXXXXHXX
+.................H.X
+.................H.X
+..H.G....$.----..H.X
+XXHXXX##XXX....XXXXX
+..H................X
+..H................X
+..H..T...*......$E.X
+XXXXXXXXXXXXXXXXXXXX

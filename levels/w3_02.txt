@@ -1,0 +1,6 @@
+title: The Door Keeper
+par: 30
+---
+...................X
+.P..A.$.D.$$$.p.*.EX
+XXXXXXXXXXXXXXXXXXXX

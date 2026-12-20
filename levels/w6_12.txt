@@ -1,0 +1,32 @@
+title: Vault: The Hollow Altar
+par: 35
+shrine_radius: 9
+---
+...................X
+...................X
+.P$..$...........$.X
+XXXXXXXXXXXX###XXXXX
+...................X
+...............$...X
+...----......./XX\.X
+XXX....XX###XXXXXXXX
+...................X
+...................X
+..a...........Q....X
+XXXXXXXX###XXXXXXXXX
+...................X
+...................X
+..$.----*$T$.....$.X
+XXXX....XXXXX###XXXX
+...................X
+...................X
+..N..G.R..----...H.X
+XXXXXXXXXX....XXXHXX
+.................H.X
+.........$.......H.X
+..H.$Q../XX\.....H.X
+XXHXXXXXXXXXXXXXXXXX
+..H................X
+..H................X
+..H.....a...*...$E.X
+XXXXXXXXXXXXXXXXXXXX

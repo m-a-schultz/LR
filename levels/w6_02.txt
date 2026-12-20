@@ -1,0 +1,8 @@
+title: Step Up
+par: 30
+---
+...................X
+........$..P.R.$.*EX
+.A.T.$$.##########XX
+##################XX
+XXXXXXXXXXXXXXXXXXXX

@@ -1,0 +1,19 @@
+title: Lattice Walk
+par: 23
+---
+...................X
+...................X
+.P$................X
+XXXXXXXX###XXXXXXXXX
+...................X
+...................X
+..H.../XX\......Q..X
+XXHXXXXXXXXX##XXXXXX
+..H................X
+..H................X
+..H.........T..$.H.X
+XXXXXX##XXXXXXXXXHXX
+.................H.X
+.................H.X
+..E$$*...N..G....H.X
+XXXXXXXXXXXXXXXXXXXX

@@ -1,0 +1,23 @@
+title: Quiet Shift
+par: 26
+---
+...................X
+...................X
+.P.................X
+XXXXX###XXXXXXXXXXXX
+...................X
+...................X
+..H...a....Q.......X
+XXHXXXXXXXXXXX##XXXX
+..H................X
+..H................X
+..H.$*......----.H.X
+XXXXXXXX##XX....XHXX
+.................H.X
+.................H.X
+..H..Q.$......T$.H.X
+XXHXXXXXX##XXXXXXXXX
+..H................X
+..H...$............X
+..H../XX\.....$*Ea.X
+XXXXXXXXXXXXXXXXXXXX

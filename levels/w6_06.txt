@@ -1,0 +1,24 @@
+title: Offering Hall
+par: 39
+shrine_radius: 9
+---
+...................X
+...................X
+.P$........----....X
+XXXXX###XXX....XXXXX
+...................X
+...................X
+..H..R......G..N...X
+XXHXXXXX##XXXXXXXXXX
+..H................X
+..H................X
+..H...a.T$*$.....H.X
+XXXXXXXXXXXXX##XXHXX
+.................H.X
+.................H.X
+..H..........Q...H.X
+XXHXXXXX##XXXXXXXXXX
+..H................X
+..H................X
+..H.N..G...*....$$EX
+XXXXXXXXXXXXXXXXXXXX

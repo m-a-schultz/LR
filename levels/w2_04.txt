@@ -1,0 +1,15 @@
+title: Glow Gallery
+par: 22
+---
+...................X
+...................X
+.P..----.........H.X
+XXXX....XX##XXXXXHXX
+.................H.X
+.................H.X
+..H.......$$.Q.$.H.X
+XXHXXXX##XXXXXXXXXXX
+..H................X
+..H................X
+..H...a.........*E.X
+XXXXXXXXXXXXXXXXXXXX

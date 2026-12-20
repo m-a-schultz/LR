@@ -1,0 +1,20 @@
+title: Ringing Walls
+par: 24
+shrine_radius: 9
+---
+...................X
+...................X
+.P.................X
+XXXXXXXXXX###XXXXXXX
+...................X
+........$..........X
+..H..Q./XX\......$.X
+XXHXXXXXXXXXXX##XXXX
+..H................X
+..H................X
+..H..$R$.....G.N.H.X
+XXXXXXXXX##XXXXXXHXX
+.................H.X
+.................H.X
+....a.T..E...$*..H.X
+XXXXXXXXXXXXXXXXXXXX
